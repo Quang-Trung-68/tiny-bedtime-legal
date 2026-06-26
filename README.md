@@ -4,7 +4,8 @@ Public legal documents for the **Tiny Bedtime Stories** mobile app (iOS).
 
 - [`privacy.html`](./privacy.html) — Privacy Policy
 - [`terms.html`](./terms.html) — Terms of Use (EULA)
-- [`index.html`](./index.html) — landing page linking both
+- [`delete-account.html`](./delete-account.html) — Account & Data Deletion
+- [`index.html`](./index.html) — landing page linking all
 
 ## Hosting
 

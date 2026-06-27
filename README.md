@@ -1,10 +1,10 @@
-# Tiny Bedtime Stories — Legal
+# Bedtime Stories: Tiny Books — Legal
 
-Public legal documents for the **Tiny Bedtime Stories** mobile app (iOS).
+Public legal documents for the **Bedtime Stories: Tiny Books** mobile app (iOS + Android), by **APPX MEDIA**.
 
 - [`privacy.html`](./privacy.html) — Privacy Policy
-- [`terms.html`](./terms.html) — Terms of Use (EULA)
-- [`delete-account.html`](./delete-account.html) — Account & Data Deletion
+- [`terms.html`](./terms.html) — Terms & Conditions
+- [`delete-account.html`](./delete-account.html) — Data Deletion
 - [`index.html`](./index.html) — landing page linking all
 
 ## Hosting
@@ -18,7 +18,7 @@ These pages can be served for free via **GitHub Pages**:
 3. Put those URLs in the App (env `EXPO_PUBLIC_PRIVACY_URL` / `EXPO_PUBLIC_TERMS_URL`)
    and in App Store Connect (App Privacy + EULA fields).
 
-> ⚠️ These documents are **templates** describing the app's actual data practices
-> (Firebase anonymous auth, optional sign-in, RevenueCat subscriptions, child name stored
-> on-device only, no ads/tracking). Replace every `[PLACEHOLDER]` (company name, contact
-> email, jurisdiction) and have them **reviewed by qualified legal counsel** before use.
+> ⚠️ These documents describe the app's data practices for an **anonymous-only** model
+> (no login/accounts; Firebase anonymous identifier; RevenueCat subscriptions; child name
+> stored on-device only; no ads/tracking; no microphone). They are a starting point and
+> should be **reviewed by qualified legal counsel** before publication.
